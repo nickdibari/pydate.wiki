@@ -12,20 +12,20 @@ Vanessa Gutierrez (https://github.com/vgutierrez9)
 
 ###Get_Emails
 
-Nicholas DiBari
+1. Nicholas DiBari
 
-+Database Management
+  +Database Management
 
-+Priority Assigning
+  +Priority Assigning
 
-+Driver
+  +Driver
 
 
-Sam Brown
+2. Sam Brown
 
-+Server Connection
+  +Server Connection
 
-+Target Matching
+  +Target Matching
 
 
 
