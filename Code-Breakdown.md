@@ -12,7 +12,13 @@ Vanessa Gutierrez (https://github.com/vgutierrez9)
 
 ###Get_Emails
 
-1. Nicholas DiBari
+1. Brown
+
+  + Server Connection
+
+  + Target Matching
+
+2. DiBari
 
   + Database Management
 
@@ -21,11 +27,18 @@ Vanessa Gutierrez (https://github.com/vgutierrez9)
   + Driver
 
 
-2. Sam Brown
+###Display_Emails
 
-  + Server Connection
+1. DiBari
+   
+   + Prompt
 
-  + Target Matching
+2. MacKoul
+   
+   + Search
 
+3. Gutierrez
 
+   + Print
 
+   + Delete
