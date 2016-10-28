@@ -15,12 +15,17 @@ Vanessa Gutierrez (https://github.com/vgutierrez9)
 Nicholas DiBari
 
 -Database Management
+
 -Priority Assigning
+
 -Driver
 
 
 Sam Brown
 
 -Server Connection
+
 -Target Matching
+
+
 
