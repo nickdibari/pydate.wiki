@@ -14,6 +14,7 @@ Once you have your new branch, you will make your changes in that branch. Keepin
 
   1) `git add <File>`
     
+
     This will add the file to the commit to push. In our example, it would look like: `git add Get_Emails.py`
 
   2) `git commit -m "<Descriptive Message>"`
