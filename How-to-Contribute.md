@@ -14,12 +14,12 @@ Once you have your new branch, you will make your changes in that branch. Keepin
 
   1) `git add <File>`
     
-    This will add the file to the commit to push. In our example, it would look like: `git add Get_Emails.py`.
+    This will add the file to the commit to push. In our example, it would look like: git add Get_Emails.py.
 
   2) `git commit -m "<Descriptive Message>"`
 
-    This take a "snapshot" of the file to be changed. It records the additions and subtractions made to each file added to the commit. The message is a brief summary of what you've done in the commit. Our example could be something like `git commit -m "Added criteria to check for keyword 'RSVP'"`.
+    This take a "snapshot" of the file to be changed. It records the additions and subtractions made to each file added to the commit. The message is a brief summary of what you've done in the commit. Our example could be something like git commit -m "Added criteria to check for keyword 'RSVP'".
 
   3) `git push origin <Branch Name>`
 
-    This uploads the code to your remote branch on Github. Will create a new branch if one does not exist, updates currently existing branch. Our command would be `git push origin DiBari_Get_SetPriority_RSVP`.
+    This uploads the code to your remote branch on Github. Will create a new branch if one does not exist, updates currently existing branch. Our command would be git push origin DiBari_Get_SetPriority_RSVP.
