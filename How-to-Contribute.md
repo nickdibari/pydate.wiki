@@ -28,4 +28,10 @@ Once you have your new branch, you will make your changes in that branch. Keepin
 
   - This uploads the code to your remote branch on Github. Will create a new branch if one does not exist, updates currently existing branch. Our command would be 
 
-    `git push origin DiBari_Get_SetPriority_RSVP`
+    `git push origin DiBari_Get_SetPriority-RSVP`
+
+## 3. Merging Code
+
+Now that we have a branch on Github, we want to merge it into the master branch and be in production code. To merge code into the master branch. Submitting a pull request is the process by which a contributor expresses interests in getting their code merged into the master branch. To open a pull request, simply open your branch in the online Github repo through a web browser. Click the grey button next to the branch name labeled 'New pull request'. The base should be the branch named master, and the compare should be the branch you wish to merge in. After giving your pull request a name and description, click the green 'Create pull request' button to open your pull request. 
+
+In order to ensure code quality, all pull requests must receive at least one approval in the form of an approval comment left by another contributor in the repo. You can notify `@<user>` in the comment section to send a user a notification to review your code, or wait until one of the admins has a chance to review it. Once the pull request receives an approval, the pull request can be merged in and your contributions are added to the master branch. 
